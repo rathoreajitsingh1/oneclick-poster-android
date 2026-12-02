@@ -1,0 +1,27 @@
+name: oneclick_poster
+description: "OneClick Poster mobile application built with Flutter."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.5.1
+  dio: ^5.4.3
+  shared_preferences: ^2.2.2
+  image_picker: ^1.0.7
+  flutter_image_compress: ^2.1.0
+  share_plus: ^7.2.2
+  path_provider: ^2.1.2
+  lucide_icons: ^0.257.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
